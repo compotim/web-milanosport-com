@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://compotim.github.io/web-milanosport-com/sitemap.xml
